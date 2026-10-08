@@ -914,3 +914,8 @@ CONFIG_TMPFS_XATTR=y
 # Baseband-guard
 #
 CONFIG_BBG=y
+
+#
+# Bore Scheduler
+#
+CONFIG_SCHED_BORE=y
