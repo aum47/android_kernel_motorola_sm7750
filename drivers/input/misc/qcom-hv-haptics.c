@@ -749,6 +749,7 @@ struct haptics_hw_config {
 	struct brake_cfg	brake;
 	u32			vmax_mv;
 	u32			fifo_vmax_mv;
+	u32			vmax_mv_debug;
 	u32			t_lra_us;
 	u32			cl_t_lra_us;
 	u32			lra_min_mohms;
