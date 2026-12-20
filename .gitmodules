@@ -10,3 +10,6 @@
 [submodule "susfs4ksu"]
 	path = susfs4ksu
 	url = https://gitlab.com/simonpunk/susfs4ksu
+[submodule "NoMount"]
+	path = NoMount
+	url = https://github.com/maxsteeel/nomount
