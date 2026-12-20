@@ -1,3 +1,6 @@
 [submodule "Droidspaces-OSS"]
 	path = Droidspaces-OSS
 	url = https://github.com/ravindu644/Droidspaces-OSS
+[submodule "Baseband-guard"]
+	path = Baseband-guard
+	url = https://github.com/vc-teahouse/Baseband-guard
